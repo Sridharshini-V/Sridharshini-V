@@ -22,40 +22,27 @@
   <img src="https://skillicons.dev/icons?i=python,java,c,js" />
 </p>
 
-### Frontend Development
+### Web Development – Frontend
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,tailwind" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
 </p>
 
 ### Backend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,flask" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,python,flask" />
 </p>
 
-### Database
+### Database Management
 <p>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
-### Artificial Intelligence
-- Generative AI
-- Large Language Models (LLMs)
-- Prompt Engineering
-- AI-powered Application Development
-- Google Gemini API
+### AI & Emerging Technologies
+- Artificial Intelligence and Machine Learning – currently learning
+- Exploring Generative AI and Large Language Models
+- Interested in building AI-powered applications
 
-### Cloud Computing & DevOps
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,azure,docker,kubernetes,linux" />
-</p>
-
-- Cloud Fundamentals
-- AWS Cloud Fundamentals
-- Azure Cloud Fundamentals
-- Docker & Kubernetes Fundamentals
-- CI/CD Fundamentals
-
-### Tools & Technologies
+### Developer Tools
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
@@ -109,7 +96,7 @@
 ---
 
 <p align="center">
-  Thanks for visiting my profile! 💙
+  <b>Curiosity drives me. Code helps me create. 🚀</b>
   <br/>
-  <i>Build | Innovate | Learn | Grow 🚀</i>
+  <i>Always exploring, always improving — one project at a time.</i>
 </p>
