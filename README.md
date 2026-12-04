@@ -68,11 +68,17 @@
 - Add your completed certifications here.
 
 ---
-## 📊 GitHub Statistics
+
+<h2>📊 GitHub Statistics</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&starting_year=2025&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Streak Statistics" />
+  <img
+    src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&starting_year=2025&theme=radical&hide_border=true&timezone=Asia%2FKolkata"
+    alt="GitHub Streak Statistics"
+    width="75%"
+  />
 </p>
+
 ---
 
 ## 🤝 Connect With Me
