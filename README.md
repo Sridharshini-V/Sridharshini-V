@@ -51,6 +51,13 @@
 
 ## 🚀 Projects
 
+### 🤖 AI-Based Multi-Bias Detection System
+**Tech Stack:** Machine Learning | NLP | BERT | Python
+
+- Developed an AI-powered system to identify biased and unfair language in text using Natural Language Processing (NLP) and BERT.
+- Implemented biased-word highlighting with fair and inclusive alternative suggestions to promote unbiased communication.
+- Designed REST APIs and integrated an AI chatbot for knowledge retrieval and user assistance.
+
 ### 🛍️ Modern Web-Based Fashion Platform
 - Developed a full-stack fashion e-commerce platform.
 - Implemented product browsing, search, category filtering and product details.
