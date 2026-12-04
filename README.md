@@ -2,9 +2,11 @@
 
 ### 🎓 AI & Data Science Student | 🐍 Python Programmer | 🤖 Aspiring AI Developer
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+AI;Turning+Ideas+Into+Code;Learning+Machine+Learning;Building+Smart+Solutions" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=900&color=FF61D8&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Dharshini+%F0%9F%91%8B;Code.+Create.+Innovate.;Exploring+AI+%26+Machine+Learning;Building+Projects+with+Purpose;Turning+Curiosity+Into+Innovation+%E2%9C%A8" />
 </p>
+
 
 ## 🌟 A Little About Me
 
@@ -51,12 +53,13 @@
 
 ## 🚀 Projects
 
-### 🤖 AI-Based Multi-Bias Detection System
-**Tech Stack:** Machine Learning | NLP | BERT | Python
 
-- Developed an AI-powered system to identify biased and unfair language in text using Natural Language Processing (NLP) and BERT.
-- Implemented biased-word highlighting with fair and inclusive alternative suggestions to promote unbiased communication.
-- Designed REST APIs and integrated an AI chatbot for knowledge retrieval and user assistance.
+### 🤖 AI-Based Multi-Bias Detection System
+**Tech:** Machine Learning | NLP | BERT
+
+- Built an AI system to detect biased language in text.
+- Highlighted biased words and suggested fair alternatives.
+- Developed REST APIs and integrated an AI chatbot.
 
 ### 🛍️ Modern Web-Based Fashion Platform
 - Developed a full-stack fashion e-commerce platform.
@@ -65,26 +68,30 @@
 
 ### 💡 INNOVHACK – Innovation & Hackathon Portal
 - Developed a web-based innovation and hackathon portal.
+- Enabled participants to present and share innovative ideas.
 - Built using Python, Flask, HTML and CSS.
+  
+### 📝 To-Do List Application
+- Developed a simple To-Do List application.
+- Added features to create, edit and delete tasks.
+- Implemented task completion tracking.
 
 ---
 
 ## 🎓 Internship & Certifications
-- AWS Academy Cloud Foundations *(include if completed)*
-- Add your internship name, organization and duration here.
-- Add your completed certifications here.
+- AWS Academy Cloud Foundations – Amazon Web Services (AWS).
+- Cloud Computing Intern – NXT Logic Software Solutions, Coimbatore(18 May 2026 to 18 June 2026).
+- Cisco Networking Academy – Courses Completion.
 
 ---
 
-<h2>📊 GitHub Statistics</h2>
+
+<h2>🔥 GitHub Streak</h2>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&starting_year=2025&theme=radical&hide_border=true&timezone=Asia%2FKolkata"
-    alt="GitHub Streak Statistics"
-    width="75%"
-  />
+  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&starting_year=2025&theme=radical&hide_border=true&timezone=Asia%2FKolkata" width="75%" />
 </p>
+
 
 ---
 
