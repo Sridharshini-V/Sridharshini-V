@@ -2,11 +2,9 @@
 
 ### 🎓 AI & Data Science Student | 🐍 Python Programmer | 🤖 Aspiring AI Developer
 
-```html
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Sridharshini+V+%F0%9F%91%8B;AI+%26+Data+Science+Enthusiast+%F0%9F%A4%96;Turning+Data+Into+Insights+%F0%9F%93%8A;Coding+Ideas+Into+Reality+%F0%9F%92%BB;Curious+Mind.+Creative+Builder.+Lifelong+Learner+%E2%9C%A8" />
-</p>
-```
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Exploring+the+World+of+AI;Turning+Ideas+Into+Code;Learning+Machine+Learning;Building+Smart+Solutions" />
+</p> 
 
 ## 🌟 A Little About Me
 
