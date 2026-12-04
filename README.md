@@ -86,12 +86,12 @@
 ---
 
 
-
 <h2>🔥 GitHub Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true&date_format=M%20j%5B%2C%20Y%5D" width="75%" />
+  <img src="https://streak-stats.demolab.com/?user=YOUR_GITHUB_USERNAME&starting_year=2026&theme=radical&hide_border=true&timezone=Asia%2FKolkata" width="75%" alt="GitHub streak statistics" />
 </p>
+
 
 
 ---
