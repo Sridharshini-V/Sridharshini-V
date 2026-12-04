@@ -3,8 +3,9 @@
 ### 🎓 AI & Data Science Student | 🐍 Python Programmer | 🤖 Aspiring AI Developer
 
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&duration=3000&pause=900&color=FF61D8&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Dharshini+%F0%9F%91%8B;Code.+Create.+Innovate.;Exploring+AI+%26+Machine+Learning;Building+Projects+with+Purpose;Turning+Curiosity+Into+Innovation+%E2%9C%A8" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=FF4D6D&center=true&vCenter=true&width=850&lines=Welcome+to+my+Digital+Space+%E2%9C%A8;Dharshini+%7C+Software+Developer;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Creative+Ideas+Into+Code+%F0%9F%92%BB;Learning+Today.+Building+Tomorrow.+%F0%9F%9A%80" />
 </p>
 
 
@@ -21,7 +22,7 @@
 
 ### Programming Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,c,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,c," />
 </p>
 
 ### Web Development – Frontend
@@ -45,8 +46,9 @@
 - Interested in building AI-powered applications
 
 ### Developer Tools
+
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+  <img src="https://skillicons.dev/icons?i=postman,git,github,vscode" />
 </p>
 
 ---
