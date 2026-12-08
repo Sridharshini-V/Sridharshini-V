@@ -1,8 +1,8 @@
-Hi, I'm Sridharshini V 👋
+Hey there! 👋 I'm Sridharshini V
+
+🎓 AI & Data Science Student |🤖 Aspiring AI Developer | 📊 Data Science Enthusiast
 
 <div align="center">
-
-AI & Data Science Undergraduate | Aspiring AI Engineer | Data Science Enthusiast
 
 🎓 B.Tech Artificial Intelligence & Data Science — 2028
 🏫 KIT – Kalaignarkarunanidhi Institute of Technology
