@@ -6,14 +6,12 @@
   Data Science Enthusiast
 </h2>
 
-<div align="center">
-
-🎓 B.Tech Artificial Intelligence & Data Science — 2028
-🏫 KIT – Kalaignarkarunanidhi Institute of Technology
-📚 Pre-Final Year Student
-📍 Coimbatore, Tamil Nadu, India
-
-</div>
+<p align="center">
+  🎓 B.Tech Artificial Intelligence & Data Science — 2028<br>
+  🏫 KIT - Kalaignarkarunanidhi Institute of Technology<br>
+  📚 Pre-Final Year Student<br>
+  📍 Coimbatore, Tamil Nadu, India
+</p>
 
 
 
