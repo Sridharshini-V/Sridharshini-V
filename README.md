@@ -1,4 +1,4 @@
-<h1 align="center"><b>Sridharshini V</b></h1>
+<h1 align="center"><b>Hi 👋, I'm Sridharshini V</b></h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=FF4D6D&center=true&vCenter=true&width=850&lines=Welcome+to+my+Digital+Space+%E2%9C%A8;Software+Developer;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Creative+Ideas+Into+Code+%F0%9F%92%BB;Learning+Today.+Building+Tomorrow.+%F0%9F%9A%80" />
@@ -93,6 +93,19 @@
 - Implemented task completion tracking.
 
 ---
+<h2>🎯 Coding Profiles</h2>
+
+<p>
+  <a href="YOUR_LEETCODE_PROFILE_LINK">
+    <img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
+  </a>
+</p>
+
+<p>
+  <a href="YOUR_CODECHEF_PROFILE_LINK">
+    <img src="https://img.shields.io/badge/CODECHEF-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef">
+  </a>
+</p>
 
 ## 🎓 Internship & Certifications
 - AWS Academy Cloud Foundations – Amazon Web Services (AWS).
@@ -115,7 +128,7 @@
 ---
 
 <p align="center">
-  <b>Curiosity drives me. Code helps me create. 🚀</b>
+  <b>Exploring intelligence. Building innovation. Creating a smarter tomorrow.🌸</b>
   <br/>
-  <i>Always exploring, always improving — one project at a time.</i>
+  <i>Driven by curiosity, powered by code, and inspired to make a difference. 🚀.</i>
 </p>
