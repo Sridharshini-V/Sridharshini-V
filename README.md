@@ -1,6 +1,11 @@
-# Hey there! 👋 I'm Sridharshini V
+Hi, I'm Sridharshini V 👋
 
-### 🎓 AI & Data Science Student | 🐍 Python Programmer | 🤖 Aspiring AI Developer
+AI & Data Science Student | Python Developer | Aspiring AI Engineer
+
+🎓 B.Tech Artificial Intelligence & Data Science Undergraduate
+🏫 KIT – Kalaignarkarunanidhi Institute of Technology
+📚 Pre-Final Year Student
+📍 Coimbatore, Tamil Nadu, India
 
 
 
