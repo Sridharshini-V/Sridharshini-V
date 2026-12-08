@@ -1,5 +1,9 @@
 <h1 align="center"><b>Sridharshini V</b></h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=FF4D6D&center=true&vCenter=true&width=850&lines=Welcome+to+my+Digital+Space+%E2%9C%A8;Software+Developer;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Creative+Ideas+Into+Code+%F0%9F%92%BB;Learning+Today.+Building+Tomorrow.+%F0%9F%9A%80" />
+</p>
+
 <h2 align="center">
   AI & Data Science Undergraduate | 
   <b>Aspiring AI Engineer</b> | 
@@ -13,14 +17,7 @@
   📍 Coimbatore, Tamil Nadu, India
 </p>
 
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=FF4D6D&center=true&vCenter=true&width=850&lines=Welcome+to+my+Digital+Space+%E2%9C%A8;Dharshini+%7C+Software+Developer;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Creative+Ideas+Into+Code+%F0%9F%92%BB;Learning+Today.+Building+Tomorrow.+%F0%9F%9A%80" />
-</p>
-
-
-## 🌟 A Little About Me
+## 🌟 About Me
 
 - 🎓 Pursuing Artificial Intelligence and Data Science.
 - 💡 Curious about how technology can solve real-world challenges.
