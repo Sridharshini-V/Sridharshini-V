@@ -71,8 +71,6 @@
 
 
 ### 🤖 AI-Based Multi-Bias Detection System
-**Tech:** Machine Learning | NLP | BERT
-
 - Built an AI system to detect biased language in text.
 - Highlighted biased words and suggested fair alternatives.
 - Developed REST APIs and integrated an AI chatbot.
