@@ -1,7 +1,7 @@
 <h1 align="center"><b>Hi 👋, I'm Sridharshini V</b></h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=FF4D6D&center=true&vCenter=true&width=850&lines=Welcome+to+my+Digital+Space+%E2%9C%A8;Software+Developer;Exploring+AI+%26+Machine+Learning+%F0%9F%A4%96;Turning+Creative+Ideas+Into+Code+%F0%9F%92%BB;Learning+Today.+Building+Tomorrow.+%F0%9F%9A%80" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=BA7961&center=true&vCenter=true&width=850&lines=AI+%26+Data+Science+Undergraduate;Aspiring+AI+Engineer;Interested+in+Machine+Learning+%26+Data+Science;Developing+Intelligent+Solutions;Turning+Ideas+Into+Technology" alt="Typing SVG" />
 </p>
 
 <h2 align="center">
