@@ -48,11 +48,15 @@
   <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
-### AI & Emerging Technologies
-- Artificial Intelligence and Machine Learning – currently learning
-- Exploring Generative AI and Large Language Models
-- Interested in building AI-powered applications
+### 🤖 AI & Emerging Technologies
 
+- Learning Artificial Intelligence and Machine Learning.
+- Exploring Generative AI and LLMs.
+- Learning Natural Language Processing (NLP).
+- Exploring Deep Learning and BERT.
+- Interested in developing AI-powered applications.
+- Exploring new technologies and AI tools.
+  
 ### Developer Tools
 
 <p>
