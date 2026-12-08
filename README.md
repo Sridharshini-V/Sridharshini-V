@@ -1,6 +1,5 @@
-Hey there! 👋 I'm Sridharshini V
-
-🎓 AI & Data Science Student |🤖 Aspiring AI Developer | 📊 Data Science Enthusiast
+👋 I'm Sridharshini V
+🎓 AI & Data Science Student | 🐍 Python Programmer | 🤖 Aspiring AI Developer
 
 <div align="center">
 
