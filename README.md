@@ -86,6 +86,11 @@
 - Developed a web-based innovation and hackathon portal.
 - Enabled participants to present and share innovative ideas.
 - Built using Python, Flask, HTML and CSS.
+
+### 🩺 Diabetes Prediction Using Quantum Random Forest
+- Developed a diabetes prediction model using the PIMA Indian Diabetes Dataset.
+- Applied data preprocessing, SMOTE and SHOA-based feature optimization.
+- Evaluated prediction performance using accuracy and a confusion matrix.
   
 ### 📝 To-Do List Application
 - Developed a simple To-Do List application.
@@ -108,11 +113,17 @@
 </p>
 
 ## 🎓 Internship & Certifications
-- AWS Academy Cloud Foundations – Amazon Web Services (AWS).
 - Cloud Computing Intern – NXT Logic Software Solutions, Coimbatore(18 May 2026 to 18 June 2026).
-- Cisco Networking Academy – Courses Completion.
+- AWS Academy Cloud Foundations – Amazon Web Services (AWS).
+- AI Essentials — University of Pennsylvania
+- Python Essentials 1 & 2 — Cisco Networking Academy
+- Data Visualization — IBM
 
 ---
+## 📊 GitHub Statistics
+<p align="center">
+  <img width="70%" src="https://streak-stats.demolab.com?user=Sridharshini-V&hide_border=true&background=FFF1E6&ring=FF4D6D&fire=FF4D6D&currStreakLabel=FF4D6D&sideLabels=754A39&dates=BA7961&currStreakNum=C47A60&sideNums=C47A60" alt="GitHub Streak Stats" />
+</p>
 
 ## 🤝 Connect With Me
 
